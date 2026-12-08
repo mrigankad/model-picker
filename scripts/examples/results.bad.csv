@@ -1,0 +1,5 @@
+model,score,p50_ms,p95_ms,cost_per_1k
+frontier-a,0.91,1450,3200,4.20
+frontier-a,0.91,1450,3200,4.20
+small-c,91,420,300,abc
+open-e,0.80,1700,1600,0.90

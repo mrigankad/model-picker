@@ -1,0 +1,6 @@
+model,score,p50_ms,p95_ms,cost_per_1k,context_tokens,fallback
+frontier-a,0.91,1450,3200,4.20,200000,no
+frontier-b,0.90,1100,2400,2.80,128000,yes
+small-c,0.84,420,900,0.35,32000,no
+small-d,0.86,510,1300,0.60,32000,no
+open-e,0.80,1700,2000,0.90,32000,no
